@@ -3,9 +3,8 @@
 Juego de escritorio en Java con Swing, inspirado en Flappy Bird. Trabajo Final de **Lenguajes de Programación III** (Ingeniería de Sistemas, UCSM).
 
 El jugador hace saltar a un pato entre tuberías; cada tubería superada suma un punto y los 10 mejores puntajes se guardan en un ranking persistente (archivo CSV).
-
-<img width="1918" height="1137" alt="Captura de pantalla 2026-12-07 102646" src="https://github.com/user-attachments/assets/01f65baa-055e-437d-bd0a-8a7129fa87ea" />
 <img width="1918" height="1140" alt="Captura de pantalla 2026-12-07 102521" src="https://github.com/user-attachments/assets/3d950c7f-ee33-4ef6-80d7-a8fe76553dc6" />
+<img width="1918" height="1137" alt="Captura de pantalla 2026-12-07 102646" src="https://github.com/user-attachments/assets/01f65baa-055e-437d-bd0a-8a7129fa87ea" />
 <img width="1918" height="1137" alt="Captura de pantalla 2026-12-07 102703" src="https://github.com/user-attachments/assets/3f9f0f03-acd0-4957-8197-70b0cfe17d5c" />
 
 ## Integrantes
