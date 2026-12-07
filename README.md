@@ -94,4 +94,4 @@ Debe terminar con `TODAS LAS PRUEBAS OK` (23 comprobaciones: partida, Observer, 
 
 ## Uso de IA
 
-Se usó Claude (Anthropic) como apoyo para redactar el informe y este README, orientar en la elaboración de los diagramas UML y revisar el código contra los lineamientos. Detalle completo en la sección 8 del informe.
+Se usó Claude (Anthropic) como apoyo para redactar el informe y este README, herramienta de orientación y consulta durante el desarrollo de los diagramas UML y revisar el código contra los lineamientos. Detalle completo en la sección 8 del informe.
